@@ -184,8 +184,9 @@ same application — a small shop with orders and customer accounts.
    and notifications; errors; the rules shared with http.
 15. **[Let an AI Assistant Call the API](api/15.tools.md)**
    — summary: turning mcp on and publishing a method as a tool; describing tools; what a tool
-   takes and answers; files a tool answers, and the variant a model is given; hints; instructions; credentials, anonymous access and browser origins; a
-   host of its own; icons; the protocol in brief.
+   takes and answers; files a tool answers, and the variant a model is given; hints;
+   instructions; credentials, anonymous access and browser origins; a host of its own; icons;
+   the protocol in brief.
 16. **[Describe the API](api/16.discovery.md)**
    — summary: asking a resource with options; the whole tree and its page; what a caller is
    shown; describing resources, methods and parameters; hiding a method.
